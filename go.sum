@@ -32,8 +32,8 @@ github.com/aws/aws-sdk-go-v2/service/autoscaling v1.66.1 h1:kGlbhb5GMfkP/bcqcbt3
 github.com/aws/aws-sdk-go-v2/service/autoscaling v1.66.1/go.mod h1:z45kurrOonQepd3SN5LIgropAn1NGHwBn1yOMF+QVFU=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.69.1 h1:2ANEV0YkO/NlWxVmHBui7w7NE3lHW2sJji+OtjKJwck=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.69.1/go.mod h1:O7cQtpXZSk+P59gPFZIpcMpKwLk5d9zabFpV8fw68RM=
-github.com/aws/aws-sdk-go-v2/service/codebuild v1.81.1 h1:IQuIZwIV0ayi3imq6Jkqb+7hIycupopYRKP5hAJ8w90=
-github.com/aws/aws-sdk-go-v2/service/codebuild v1.81.1/go.mod h1:rmujWJQQBYMX7lnEZmrYGmFKAkxEO7bU8QIf+10CalQ=
+github.com/aws/aws-sdk-go-v2/service/codebuild v1.82.0 h1:Bb5pi6dD5haWUY9pFiuP5SHUtjCF/h5KpZ6P1PyoieA=
+github.com/aws/aws-sdk-go-v2/service/codebuild v1.82.0/go.mod h1:rmujWJQQBYMX7lnEZmrYGmFKAkxEO7bU8QIf+10CalQ=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.57.2 h1:J2ibOhlMLx1o6QwDFsHHfbQjaZ6t5LXodiLNuK6jbZA=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.57.2/go.mod h1:Tj8VcffnduuewrM8HN8xQ9wzzez0CJ0FGSGEovq7Sgs=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.297.1 h1:9nfacm+uWgbdPaOplvJjxN50qgthexb7GOR/97ygc5o=
